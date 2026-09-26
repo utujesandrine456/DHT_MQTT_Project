@@ -5,6 +5,8 @@ from datetime import datetime, timezone
 import serial
 import paho.mqtt.client as mqtt
 
+import utils.transport
+import utils.session
 SERIAL_PORT = "COM9"       
 
 BAUD_RATE = 9600                 
